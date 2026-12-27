@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace TMB.Challenge.Application.DTOs.Order;
+namespace Pedidos.Application.DTOs.Order;
 
 public class OrderCreateDTO
 {

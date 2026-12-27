@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace TMB.Challenge.Domain.Entities;
+namespace Pedidos.Domain.Entities;
 
 public class OutboxMessage
 {

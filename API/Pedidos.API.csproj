@@ -26,8 +26,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Application\TMB.Challenge.Application.csproj" />
-    <ProjectReference Include="..\Infrastructure\TMB.Challenge.Infrastructure.csproj" />
+    <ProjectReference Include="..\Application\Pedidos.Application.csproj" />
+    <ProjectReference Include="..\Infrastructure\Pedidos.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

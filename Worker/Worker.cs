@@ -1,4 +1,4 @@
-namespace TMB.Challenge.Worker;
+namespace Pedidos.Worker;
 
 public class Worker : BackgroundService
 {

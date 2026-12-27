@@ -1,5 +1,5 @@
 using Microsoft.AspNetCore.SignalR;
-namespace TMB.Challenge.API.Hubs;
+namespace Pedidos.API.Hubs;
 
 public class OrdersHub : Hub
 {

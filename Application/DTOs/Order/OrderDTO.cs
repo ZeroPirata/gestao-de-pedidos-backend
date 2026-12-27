@@ -1,8 +1,8 @@
 using System.ComponentModel.DataAnnotations;
-using TMB.Challenge.Domain.Entities;
-using TMB.Challenge.Domain.Enum;
+using Pedidos.Domain.Entities;
+using Pedidos.Domain.Enum;
 
-namespace TMB.Challenge.Application.DTOs.Order;
+namespace Pedidos.Application.DTOs.Order;
 
 
 public class OrderDTO

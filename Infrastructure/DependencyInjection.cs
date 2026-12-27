@@ -1,15 +1,15 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using TMB.Challenge.Infrastructure.Data;
-using TMB.Challenge.Infrastructure.Config;
+using Pedidos.Infrastructure.Data;
+using Pedidos.Infrastructure.Config;
 using Microsoft.AspNetCore.Hosting;
-using TMB.Challenge.Application.Interfaces;
-using TMB.Challenge.Infrastructure.Repository;
-using TMB.Challenge.Infrastructure.Services;
+using Pedidos.Application.Interfaces;
+using Pedidos.Infrastructure.Repository;
+using Pedidos.Infrastructure.Services;
 using Microsoft.Extensions.Hosting;
 
-namespace TMB.Challenge.Infrastructure;
+namespace Pedidos.Infrastructure;
 
 
 public static class DependencyInjection

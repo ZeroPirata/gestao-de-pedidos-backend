@@ -1,5 +1,5 @@
 
-namespace TMB.Challenge.Application.Interfaces;
+namespace Pedidos.Application.Interfaces;
 
 public interface IMessageConsumerService
 {

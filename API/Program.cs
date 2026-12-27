@@ -2,12 +2,12 @@ using Microsoft.EntityFrameworkCore;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 using Serilog;
-using TMB.Challenge.API.Hubs;
-using TMB.Challenge.API.Workers;
-using TMB.Challenge.Application;
-using TMB.Challenge.Infrastructure;
-using TMB.Challenge.Infrastructure.Config;
-using TMB.Challenge.Infrastructure.Data;
+using Pedidos.API.Hubs;
+using Pedidos.API.Workers;
+using Pedidos.Application;
+using Pedidos.Infrastructure;
+using Pedidos.Infrastructure.Config;
+using Pedidos.Infrastructure.Data;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using System.Text.Json;
 using HealthChecks.UI.Client;
@@ -22,7 +22,7 @@ builder.Host.UseSerilog((context, config) =>
 });
 
 builder.Services.AddOpenTelemetry()
-    .ConfigureResource(resource => resource.AddService("TMB.Challenge.API"))
+    .ConfigureResource(resource => resource.AddService("Pedidos.API"))
     .WithTracing(tracing => tracing
         .AddAspNetCoreInstrumentation()
         .AddConsoleExporter());

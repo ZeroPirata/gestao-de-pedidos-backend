@@ -1,9 +1,9 @@
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
-using TMB.Challenge.Application.Interfaces;
-using TMB.Challenge.Infrastructure.Data;
+using Pedidos.Application.Interfaces;
+using Pedidos.Infrastructure.Data;
 
-namespace TMB.Challenge.Worker.Processors;
+namespace Pedidos.Worker.Processors;
 
 public class OutboxProcessorWorker(
     ILogger<OutboxProcessorWorker> logger,

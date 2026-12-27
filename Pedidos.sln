@@ -5,23 +5,23 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{D82C56D6-B2CD-F611-9E31-04638F7EC30E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB.Challenge.API", "API\TMB.Challenge.API.csproj", "{60ACB626-F999-4411-B867-796980229E32}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pedidos.API", "API\Pedidos.API.csproj", "{60ACB626-F999-4411-B867-796980229E32}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Worker", "Worker", "{6A5F9DDE-3B88-372A-C771-C486FF97143A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB.Challenge.Worker", "Worker\TMB.Challenge.Worker.csproj", "{9B8774A1-73A6-45AD-96DF-1801F7CE43E4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pedidos.Worker", "Worker\Pedidos.Worker.csproj", "{9B8774A1-73A6-45AD-96DF-1801F7CE43E4}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{996CEBED-A05B-5D42-3FF0-982E087A2599}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB.Challenge.Domain", "Domain\TMB.Challenge.Domain.csproj", "{77C82236-16B0-463C-A212-E838F42CAC5C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pedidos.Domain", "Domain\Pedidos.Domain.csproj", "{77C82236-16B0-463C-A212-E838F42CAC5C}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{A74F262E-BDE7-D5D2-89E9-785413424D0A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB.Challenge.Application", "Application\TMB.Challenge.Application.csproj", "{8C3D1189-025E-4531-9AD2-0580D2C8BA5E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pedidos.Application", "Application\Pedidos.Application.csproj", "{8C3D1189-025E-4531-9AD2-0580D2C8BA5E}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{DFEE68D8-A7D0-1A41-506C-9B74AA9A7B7B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB.Challenge.Infrastructure", "Infrastructure\TMB.Challenge.Infrastructure.csproj", "{47F5845F-8FCA-44AC-8862-137A0907427A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pedidos.Infrastructure", "Infrastructure\Pedidos.Infrastructure.csproj", "{47F5845F-8FCA-44AC-8862-137A0907427A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

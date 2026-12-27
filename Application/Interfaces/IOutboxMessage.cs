@@ -1,7 +1,7 @@
-using TMB.Challenge.Application.DTOs.Order;
-using TMB.Challenge.Domain.Entities;
+using Pedidos.Application.DTOs.Order;
+using Pedidos.Domain.Entities;
 
-namespace TMB.Challenge.Application.Interfaces;
+namespace Pedidos.Application.Interfaces;
 
 public interface IOutboxMessage
 {

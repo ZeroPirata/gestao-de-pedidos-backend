@@ -1,7 +1,7 @@
 using Microsoft.Extensions.DependencyInjection;
-using TMB.Challenge.Application.Handler;
+using Pedidos.Application.Handler;
 
-namespace TMB.Challenge.Application;
+namespace Pedidos.Application;
 
 
 public static class DependencyInjection

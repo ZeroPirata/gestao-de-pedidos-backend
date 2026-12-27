@@ -1,12 +1,12 @@
 using Azure.Core;
 using Microsoft.EntityFrameworkCore;
-using TMB.Challenge.Application.Common;
-using TMB.Challenge.Application.Interfaces;
-using TMB.Challenge.Domain.Entities;
-using TMB.Challenge.Domain.Enum;
-using TMB.Challenge.Infrastructure.Data;
+using Pedidos.Application.Common;
+using Pedidos.Application.Interfaces;
+using Pedidos.Domain.Entities;
+using Pedidos.Domain.Enum;
+using Pedidos.Infrastructure.Data;
 
-namespace TMB.Challenge.Infrastructure.Repository;
+namespace Pedidos.Infrastructure.Repository;
 
 public class OrderRepository(ApplicationDbContext context) : IOrderRepository
 {

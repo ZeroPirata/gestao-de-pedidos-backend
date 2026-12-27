@@ -1,10 +1,10 @@
 // Dentro do projeto Application
-using TMB.Challenge.Application.Common;
-using TMB.Challenge.Domain.Entities;
-using TMB.Challenge.Domain.Enum;
+using Pedidos.Application.Common;
+using Pedidos.Domain.Entities;
+using Pedidos.Domain.Enum;
 
 
-namespace TMB.Challenge.Application.Interfaces;
+namespace Pedidos.Application.Interfaces;
 
 public interface IOrderRepository
 {

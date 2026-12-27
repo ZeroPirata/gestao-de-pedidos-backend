@@ -1,6 +1,6 @@
-using TMB.Challenge.Application.Interfaces;
+using Pedidos.Application.Interfaces;
 
-namespace TMB.Challenge.Worker.Processors;
+namespace Pedidos.Worker.Processors;
 
 public class OrderProcessingWorker(ILogger<OrderProcessingWorker> logger, IMessageConsumerService consumerService) : BackgroundService
 {

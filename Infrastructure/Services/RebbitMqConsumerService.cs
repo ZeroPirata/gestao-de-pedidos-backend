@@ -4,11 +4,11 @@ using RabbitMQ.Client;
 using RabbitMQ.Client.Events;
 using System.Text;
 using System.Text.Json;
-using TMB.Challenge.Application.DTOs.Order;
-using TMB.Challenge.Application.Handler;
-using TMB.Challenge.Application.Interfaces;
+using Pedidos.Application.DTOs.Order;
+using Pedidos.Application.Handler;
+using Pedidos.Application.Interfaces;
 
-namespace TMB.Challenge.Infrastructure.Services;
+namespace Pedidos.Infrastructure.Services;
 
 public class RabbitMqConsumerService : IMessageConsumerService
 {
