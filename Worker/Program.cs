@@ -1,11 +1,11 @@
 using Microsoft.EntityFrameworkCore;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
-using TMB.Challenge.Application;
-using TMB.Challenge.Infrastructure;
-using TMB.Challenge.Infrastructure.Config;
-using TMB.Challenge.Infrastructure.Data;
-using TMB.Challenge.Worker.Processors;
+using Pedidos.Application;
+using Pedidos.Infrastructure;
+using Pedidos.Infrastructure.Config;
+using Pedidos.Infrastructure.Data;
+using Pedidos.Worker.Processors;
 
 var builder = Host.CreateApplicationBuilder(args);
 
@@ -19,7 +19,7 @@ builder.Services.AddHostedService<OrderProcessingWorker>();
 builder.Services.AddHostedService<OutboxProcessorWorker>();
 
 builder.Services.AddOpenTelemetry()
-    .ConfigureResource(resource => resource.AddService("TMB.Challenge.Worker"))
+    .ConfigureResource(resource => resource.AddService("Pedidos.Worker"))
     .WithTracing(tracing => tracing
         .AddConsoleExporter());
 var host = builder.Build();

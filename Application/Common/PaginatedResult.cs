@@ -1,4 +1,4 @@
-namespace TMB.Challenge.Application.Common;
+namespace Pedidos.Application.Common;
 
 public class PaginatedResult<T>(List<T> items, int count, int pageNumber, int pageSize)
 {

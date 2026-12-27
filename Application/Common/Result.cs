@@ -1,4 +1,4 @@
-namespace TMB.Challenge.Application.Common;
+namespace Pedidos.Application.Common;
 
 public class Result<T>
 {

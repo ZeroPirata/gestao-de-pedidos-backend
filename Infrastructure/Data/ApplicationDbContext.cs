@@ -1,8 +1,8 @@
 using Microsoft.EntityFrameworkCore;
-using TMB.Challenge.Domain.Entities;
+using Pedidos.Domain.Entities;
 
 
-namespace TMB.Challenge.Infrastructure.Data;
+namespace Pedidos.Infrastructure.Data;
 
 public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : DbContext(options)
 {

@@ -1,12 +1,12 @@
-using TMB.Challenge.Application.DTOs.Order;
-using TMB.Challenge.Application.Interfaces;
-using TMB.Challenge.Domain.Entities;
+using Pedidos.Application.DTOs.Order;
+using Pedidos.Application.Interfaces;
+using Pedidos.Domain.Entities;
 using Microsoft.Extensions.Logging;
-using TMB.Challenge.Application.Common;
-using TMB.Challenge.Domain.Enum;
+using Pedidos.Application.Common;
+using Pedidos.Domain.Enum;
 
 
-namespace TMB.Challenge.Application.Handler;
+namespace Pedidos.Application.Handler;
 
 /// <summary>
 /// Classe responsavel para lidar com as requisições relacionadas a pedidos dentro da aplicação.

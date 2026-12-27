@@ -1,8 +1,8 @@
-using TMB.Challenge.Application.Interfaces;
-using TMB.Challenge.Domain.Entities;
-using TMB.Challenge.Infrastructure.Data;
+using Pedidos.Application.Interfaces;
+using Pedidos.Domain.Entities;
+using Pedidos.Infrastructure.Data;
 
-namespace TMB.Challenge.Infrastructure.Repository;
+namespace Pedidos.Infrastructure.Repository;
 
 public class OrderStatusHistoryRepository(ApplicationDbContext context) : IOrderStatusHistoryRepository
 {

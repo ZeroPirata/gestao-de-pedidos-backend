@@ -4,7 +4,7 @@
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <UserSecretsId>dotnet-TMB.Challenge.Worker-608c2a2a-b97a-4da1-9021-3ee910262c89</UserSecretsId>
+    <UserSecretsId>dotnet-Pedidos.Worker-608c2a2a-b97a-4da1-9021-3ee910262c89</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Application\TMB.Challenge.Application.csproj" />
-    <ProjectReference Include="..\Infrastructure\TMB.Challenge.Infrastructure.csproj" />
+    <ProjectReference Include="..\Application\Pedidos.Application.csproj" />
+    <ProjectReference Include="..\Infrastructure\Pedidos.Infrastructure.csproj" />
   </ItemGroup>
 </Project>

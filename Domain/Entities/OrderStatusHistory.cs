@@ -1,9 +1,9 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 using System.Text.Json.Serialization;
-using TMB.Challenge.Domain.Enum;
+using Pedidos.Domain.Enum;
 
-namespace TMB.Challenge.Domain.Entities;
+namespace Pedidos.Domain.Entities;
 
 public class OrderStatusHistory
 {

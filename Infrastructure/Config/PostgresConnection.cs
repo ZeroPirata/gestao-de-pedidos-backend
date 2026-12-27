@@ -1,7 +1,7 @@
 using Microsoft.Extensions.Configuration;
 
 
-namespace TMB.Challenge.Infrastructure.Config;
+namespace Pedidos.Infrastructure.Config;
 
 public class PostgresConnection(IConfiguration config)
 {

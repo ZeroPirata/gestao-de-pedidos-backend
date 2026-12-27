@@ -6,9 +6,9 @@ using Microsoft.AspNetCore.SignalR;
 using RabbitMQ.Client;
 using RabbitMQ.Client.Events;
 using RabbitMQ.Client.Exceptions;
-using TMB.Challenge.API.Hubs;
+using Pedidos.API.Hubs;
 
-namespace TMB.Challenge.API.Workers;
+namespace Pedidos.API.Workers;
 
 public class OrderStatusUpdateListener(ILogger<OrderStatusUpdateListener> logger, IHubContext<OrdersHub> hubContext, IConfiguration configuration) : BackgroundService
 {

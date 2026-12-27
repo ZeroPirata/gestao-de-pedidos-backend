@@ -19,8 +19,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Domain\TMB.Challenge.Domain.csproj" />
-    <ProjectReference Include="..\Application\TMB.Challenge.Application.csproj" />
+    <ProjectReference Include="..\Domain\Pedidos.Domain.csproj" />
+    <ProjectReference Include="..\Application\Pedidos.Application.csproj" />
   </ItemGroup>
 
   <ItemGroup>

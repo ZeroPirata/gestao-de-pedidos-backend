@@ -1,12 +1,12 @@
 
 using Microsoft.AspNetCore.Mvc;
-using TMB.Challenge.Application.DTOs.Order;
-using TMB.Challenge.Application.Handler;
-using TMB.Challenge.Domain.Entities;
-using TMB.Challenge.Domain.Enum;
+using Pedidos.Application.DTOs.Order;
+using Pedidos.Application.Handler;
+using Pedidos.Domain.Entities;
+using Pedidos.Domain.Enum;
 
 
-namespace TMB.Challenge.API.Controllers;
+namespace Pedidos.API.Controllers;
 
 
 [ApiController]

@@ -1,11 +1,11 @@
 using RabbitMQ.Client;
 using System.Text;
 using System.Text.Json;
-using TMB.Challenge.Application.Interfaces;
+using Pedidos.Application.Interfaces;
 using Microsoft.Extensions.Configuration;
-using TMB.Challenge.Application.DTOs.Order;
+using Pedidos.Application.DTOs.Order;
 
-namespace TMB.Challenge.Infrastructure.Services;
+namespace Pedidos.Infrastructure.Services;
 
 public class RabbitMqBusService : IMessageBusService, IDisposable
 {

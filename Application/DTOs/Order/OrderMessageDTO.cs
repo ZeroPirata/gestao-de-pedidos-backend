@@ -1,4 +1,4 @@
-namespace TMB.Challenge.Application.DTOs.Order;
+namespace Pedidos.Application.DTOs.Order;
 
 public class OrderMessageDTO
 {

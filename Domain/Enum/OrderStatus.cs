@@ -1,4 +1,4 @@
-namespace TMB.Challenge.Domain.Enum;
+namespace Pedidos.Domain.Enum;
 
 public enum OrderStatus
 {
